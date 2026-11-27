@@ -1,0 +1,26 @@
+{
+  "name": "redcap-skills",
+  "owner": {
+    "name": "gothmania"
+  },
+  "metadata": {
+    "description": "Claude skills for building REDCap projects",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "redcap-data-dictionary",
+      "source": "./",
+      "description": "Convert a case report form (Word, English or Vietnamese) into a REDCap data dictionary (.xlsx), validate it, and export CSV for import.",
+      "version": "1.0.0",
+      "author": {
+        "name": "gothmania"
+      },
+      "license": "MIT",
+      "keywords": ["redcap", "data-dictionary", "crf", "clinical-research", "survey"],
+      "category": "productivity",
+      "strict": false,
+      "skills": ["./skills/redcap-data-dictionary"]
+    }
+  ]
+}

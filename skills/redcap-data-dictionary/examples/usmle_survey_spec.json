@@ -1,0 +1,710 @@
+{
+ "form": "usmle_survey",
+ "sheet": "VN",
+ "fields": [
+  {
+   "name": "record_id",
+   "type": "text",
+   "label": "Mã phiếu"
+  },
+  {
+   "name": "text_intro",
+   "type": "descriptive",
+   "label": "<div style=\"text-align:center; font-weight:bold;\">USMLE Group<br>PHIẾU ĐIỀU TRA<br>Dành cho thành viên USMLE</div><p style=\"font-weight:normal;\">Phiếu điều tra này dành cho các bạn là thành viên nhóm USMLE, bao gồm cả những thành viên đang tham gia hoạt động trong nhóm và những thành viên đã không còn hoạt động trong nhóm. Các bạn đọc kĩ câu hỏi và khoanh tròn vào đáp án phù hợp với suy nghĩ của mình nhất. Chúng tôi thiết kế phiếu điều tra này nhằm cải thiện chất lượng hoạt động của nhóm USMLE.</p>"
+  },
+  {
+   "name": "q1_start_year",
+   "type": "radio",
+   "label": "1. Bạn bắt đầu tham gia USMLE từ khi nào?",
+   "choices": [
+    [
+     1,
+     "2006"
+    ],
+    [
+     2,
+     "2007"
+    ],
+    [
+     3,
+     "2008"
+    ],
+    [
+     4,
+     "2009"
+    ],
+    [
+     9,
+     "Không nhớ"
+    ]
+   ]
+  },
+  {
+   "name": "q2_current",
+   "type": "radio",
+   "label": "2. Hiện tại bạn còn tham gia không?",
+   "choices": [
+    [
+     1,
+     "Còn"
+    ],
+    [
+     2,
+     "Không"
+    ]
+   ]
+  },
+  {
+   "name": "q3_continue",
+   "type": "radio",
+   "label": "3. Trong tương lai bạn có muốn tiếp tục tham gia không?",
+   "choices": [
+    [
+     1,
+     "Có"
+    ],
+    [
+     2,
+     "Không"
+    ],
+    [
+     9,
+     "Không biết"
+    ]
+   ]
+  },
+  {
+   "name": "q4_reason",
+   "type": "checkbox",
+   "label": "4. Lí do bạn tham gia USMLE?",
+   "choices": [
+    [
+     1,
+     "Học tiếng Anh (nghe, nói, đọc, viết)"
+    ],
+    [
+     2,
+     "Học tiếng Anh chuyên ngành"
+    ],
+    [
+     3,
+     "Thảo luận kiến thức chuyên ngành"
+    ],
+    [
+     4,
+     "Thực tập kĩ năng (thuyết trình, thảo luận)"
+    ],
+    [
+     5,
+     "Giải trí"
+    ],
+    [
+     6,
+     "Làm quen thêm bạn bè"
+    ],
+    [
+     7,
+     "Tò mò"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn"
+  },
+  {
+   "name": "q4_reason_oth",
+   "type": "text",
+   "label": "4. Khác (ghi rõ)",
+   "branch": "[q4_reason(9)] = '1'"
+  },
+  {
+   "name": "q5_achieved",
+   "type": "checkbox",
+   "label": "5. Sau khi tham gia USMLE, bạn thấy mục đích nào của mình được như mong muốn?",
+   "choices": [
+    [
+     1,
+     "Học tiếng Anh (nghe, nói, đọc, viết)"
+    ],
+    [
+     2,
+     "Học tiếng Anh chuyên ngành"
+    ],
+    [
+     3,
+     "Thảo luận kiến thức chuyên ngành"
+    ],
+    [
+     4,
+     "Thực tập kĩ năng (thuyết trình, thảo luận)"
+    ],
+    [
+     5,
+     "Giải trí"
+    ],
+    [
+     6,
+     "Làm quen thêm bạn bè"
+    ],
+    [
+     7,
+     "Tò mò"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn"
+  },
+  {
+   "name": "q5_achieved_oth",
+   "type": "text",
+   "label": "5. Khác (ghi rõ)",
+   "branch": "[q5_achieved(9)] = '1'"
+  },
+  {
+   "name": "q6_interest",
+   "type": "checkbox",
+   "label": "6. Bạn thấy hứng thú với phần nào trong buổi thảo luận lớn?",
+   "choices": [
+    [
+     1,
+     "Presentation"
+    ],
+    [
+     2,
+     "Case-study"
+    ],
+    [
+     3,
+     "Trò chơi"
+    ],
+    [
+     4,
+     "Thảo luận"
+    ],
+    [
+     5,
+     "Góp ý về kĩ năng thuyết trình"
+    ],
+    [
+     6,
+     "Hướng dẫn về phát âm"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn"
+  },
+  {
+   "name": "q6_interest_oth",
+   "type": "text",
+   "label": "6. Khác (ghi rõ)",
+   "branch": "[q6_interest(9)] = '1'"
+  },
+  {
+   "name": "q7_change",
+   "type": "checkbox",
+   "label": "7. Theo bạn, phần nào trong buổi thảo luận lớn cần được thay đổi?",
+   "choices": [
+    [
+     1,
+     "Presentation"
+    ],
+    [
+     2,
+     "Case-study"
+    ],
+    [
+     3,
+     "Trò chơi"
+    ],
+    [
+     4,
+     "Thảo luận"
+    ],
+    [
+     5,
+     "Góp ý về kĩ năng thuyết trình"
+    ],
+    [
+     6,
+     "Hướng dẫn về phát âm"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn"
+  },
+  {
+   "name": "q7_change_oth",
+   "type": "text",
+   "label": "7. Khác (ghi rõ)",
+   "branch": "[q7_change(9)] = '1'"
+  },
+  {
+   "name": "q8_small_group",
+   "type": "radio",
+   "label": "8. Bạn có tham gia thường xuyên các buổi thảo luận nhóm nhỏ không?",
+   "choices": [
+    [
+     1,
+     "Có"
+    ],
+    [
+     2,
+     "Không"
+    ],
+    [
+     3,
+     "Khi có, khi không"
+    ],
+    [
+     9,
+     "Lúc tôi tham gia, chưa có hình thức này"
+    ]
+   ],
+   "note": "Nếu chọn 9, xin đến câu 17"
+  },
+  {
+   "name": "q9_sg_activity",
+   "type": "checkbox",
+   "label": "9. Trong một buổi thảo luận nhóm nhỏ, nhóm của bạn tiến hành những hoạt động gì?",
+   "choices": [
+    [
+     1,
+     "Thuyết trình về topic lần tới"
+    ],
+    [
+     2,
+     "Thảo luận về topic lần tới"
+    ],
+    [
+     3,
+     "Chuẩn bị cho phần việc của nhóm lần tới"
+    ],
+    [
+     4,
+     "Rèn luyện tiếng Anh (nghe, nói, đọc, viết)"
+    ],
+    [
+     5,
+     "Rèn luyện tiếng Anh chuyên ngành"
+    ],
+    [
+     6,
+     "Rèn luyện các kĩ năng"
+    ],
+    [
+     7,
+     "Nói chuyện, tán gẫu"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3')"
+  },
+  {
+   "name": "q9_sg_activity_oth",
+   "type": "text",
+   "label": "9. Khác (ghi rõ)",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q9_sg_activity(9)] = '1'"
+  },
+  {
+   "name": "q10_sg_effective",
+   "type": "checkbox",
+   "label": "10. Trong những hoạt động đó, bạn thấy những hoạt động nào có hiệu quả đối với bạn? (ví dụ, bạn học thêm được từ hoạt động đó …)",
+   "choices": [
+    [
+     1,
+     "Thuyết trình về topic lần tới"
+    ],
+    [
+     2,
+     "Thảo luận về topic lần tới"
+    ],
+    [
+     3,
+     "Chuẩn bị cho phần việc của nhóm lần tới"
+    ],
+    [
+     4,
+     "Rèn luyện tiếng Anh (nghe, nói, đọc, viết)"
+    ],
+    [
+     5,
+     "Rèn luyện tiếng Anh chuyên ngành"
+    ],
+    [
+     6,
+     "Rèn luyện các kĩ năng"
+    ],
+    [
+     7,
+     "Nói chuyện, tán gẫu"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3')"
+  },
+  {
+   "name": "q10_sg_effective_oth",
+   "type": "text",
+   "label": "10. Khác (ghi rõ)",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q10_sg_effective(9)] = '1'"
+  },
+  {
+   "name": "q11_sg_suggest",
+   "type": "notes",
+   "label": "11. Theo bạn, hoạt động của nhóm nhỏ nên có những hoạt động nào ngoài những hoạt động nêu trên?",
+   "note": "Câu hỏi mở, ghi rõ câu trả lời",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3')"
+  },
+  {
+   "name": "q12_leader",
+   "type": "radio",
+   "label": "12. Bạn có phải là trưởng nhóm của nhóm mình không?",
+   "choices": [
+    [
+     1,
+     "Có"
+    ],
+    [
+     2,
+     "Không"
+    ]
+   ],
+   "note": "Nếu chọn 1, xin đến câu 15",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3')"
+  },
+  {
+   "name": "q13_leader_tasks",
+   "type": "checkbox",
+   "label": "13. Theo bạn, trưởng nhóm cần thực hiện những công việc gì?",
+   "choices": [
+    [
+     1,
+     "Phân công công việc cho tuần sau"
+    ],
+    [
+     2,
+     "Tổ chức các buổi thảo luận nhóm nhỏ"
+    ],
+    [
+     3,
+     "Gắn kết các thành viên trong nhóm"
+    ],
+    [
+     4,
+     "Liên hệ với nhóm quản lí"
+    ],
+    [
+     5,
+     "Không cần làm gì cả"
+    ],
+    [
+     8,
+     "Không rõ"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn. Nếu chọn 5, xin đến câu 17",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '2'",
+   "annot": "@NONEOFTHEABOVE='5,8'"
+  },
+  {
+   "name": "q13_leader_tasks_oth",
+   "type": "text",
+   "label": "13. Khác (ghi rõ)",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '2' AND [q13_leader_tasks(9)] = '1'"
+  },
+  {
+   "name": "q14_leader_done",
+   "type": "checkbox",
+   "label": "14. Trưởng nhóm của nhóm bạn đã làm tốt những công việc nào?",
+   "choices": [
+    [
+     1,
+     "Phân công công việc cho tuần sau"
+    ],
+    [
+     2,
+     "Tổ chức các buổi thảo luận nhóm nhỏ"
+    ],
+    [
+     3,
+     "Gắn kết các thành viên trong nhóm"
+    ],
+    [
+     4,
+     "Liên hệ với nhóm quản lí"
+    ],
+    [
+     8,
+     "Không rõ"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn. Sau câu này, xin đến câu 17",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '2' AND [q13_leader_tasks(5)] = '0'",
+   "annot": "@NONEOFTHEABOVE='8'"
+  },
+  {
+   "name": "q14_leader_done_oth",
+   "type": "text",
+   "label": "14. Khác (ghi rõ)",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '2' AND [q13_leader_tasks(5)] = '0' AND [q14_leader_done(9)] = '1'"
+  },
+  {
+   "name": "q15_self_eval",
+   "type": "checkbox",
+   "label": "15. Với tư cách là trưởng nhóm, bạn đánh giá mình đã làm được những việc gì trong nhóm?",
+   "choices": [
+    [
+     1,
+     "Phân công công việc cho tuần sau"
+    ],
+    [
+     2,
+     "Tổ chức các buổi thảo luận nhóm nhỏ"
+    ],
+    [
+     3,
+     "Gắn kết các thành viên trong nhóm"
+    ],
+    [
+     4,
+     "Liên hệ với nhóm quản lí"
+    ],
+    [
+     5,
+     "Tôi không làm gì cả"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '1'",
+   "annot": "@NONEOFTHEABOVE='5'"
+  },
+  {
+   "name": "q15_self_eval_oth",
+   "type": "text",
+   "label": "15. Khác (ghi rõ)",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '1' AND [q15_self_eval(9)] = '1'"
+  },
+  {
+   "name": "q16_support",
+   "type": "radio",
+   "label": "16. Bạn cần được hỗ trợ gì từ phía nhóm quản lí?",
+   "choices": [
+    [
+     1,
+     "Kĩ năng quản lí nhóm"
+    ],
+    [
+     2,
+     "Thông tin về hoạt động nhóm"
+    ],
+    [
+     3,
+     "Kinh phí"
+    ],
+    [
+     4,
+     "Tôi không cần thêm gì cả"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '1'"
+  },
+  {
+   "name": "q16_support_oth",
+   "type": "text",
+   "label": "16. Khác (ghi rõ)",
+   "branch": "([q8_small_group] = '1' OR [q8_small_group] = '2' OR [q8_small_group] = '3') AND [q12_leader] = '1' AND [q16_support] = '9'"
+  },
+  {
+   "name": "q17_leave_reason",
+   "type": "checkbox",
+   "label": "17. Lí do bạn rời khỏi USMLE (chỉ trả lời nếu bạn đã rời khỏi USMLE)?",
+   "choices": [
+    [
+     1,
+     "Không có những hoạt động đúng như mong muốn"
+    ],
+    [
+     2,
+     "Bận rộn với công việc khác"
+    ],
+    [
+     3,
+     "Không có hứng thú"
+    ],
+    [
+     4,
+     "Mối quan hệ với các thành viên không tốt"
+    ],
+    [
+     5,
+     "Không cải thiện được gì sau khi tham gia"
+    ],
+    [
+     9,
+     "Khác"
+    ]
+   ],
+   "note": "Nhiều lựa chọn",
+   "branch": "[q2_current] = '2'"
+  },
+  {
+   "name": "q17_leave_reason_oth",
+   "type": "text",
+   "label": "17. Khác (ghi rõ)",
+   "branch": "[q2_current] = '2' AND [q17_leave_reason(9)] = '1'"
+  },
+  {
+   "name": "q18_contribute",
+   "type": "notes",
+   "label": "18. Bạn có thể đóng góp cho USMLE để hoạt động của nhóm được tốt hơn?",
+   "note": "Câu hỏi mở, ghi rõ câu trả lời"
+  },
+  {
+   "name": "text_end",
+   "type": "descriptive",
+   "label": "Xin cảm ơn bạn."
+  }
+ ],
+ "notes": [
+  {
+   "variable": "record_id",
+   "item": "Header",
+   "issue": "'MÃ PHIẾU' (form ID) used as the REDCap record ID.",
+   "decision": "record_id labelled 'Mã phiếu'; enter the paper form ID manually.",
+   "confirm": "Yes"
+  },
+  {
+   "variable": "(all)",
+   "item": "Whole form",
+   "issue": "Paper questionnaire completed by respondents ('khoanh tròn'), entered by staff.",
+   "decision": "Data-entry instrument; no survey-only action tags.",
+   "confirm": "Yes"
+  },
+  {
+   "variable": "(all)",
+   "item": "Whole form",
+   "issue": "No consent item and no section headings in the CRF.",
+   "decision": "No consent field, no consent branching, no section headers.",
+   "confirm": "No"
+  },
+  {
+   "variable": "q8_small_group",
+   "item": "Q8",
+   "issue": "'Nếu chọn 9, xin đến câu 17'.",
+   "decision": "Q9–Q16 shown only if Q8 = 1, 2 or 3 (explicit list, so a blank Q8 also hides them). Instruction kept in Field Note.",
+   "confirm": "No"
+  },
+  {
+   "variable": "q12_leader",
+   "item": "Q12",
+   "issue": "'Nếu chọn 1, xin đến câu 15'.",
+   "decision": "Q13–Q14 shown only if Q12 = 2; Q15–Q16 only if Q12 = 1.",
+   "confirm": "No"
+  },
+  {
+   "variable": "q13_leader_tasks",
+   "item": "Q13",
+   "issue": "'Nếu chọn 5, xin đến câu 17'.",
+   "decision": "Q14 shown only if Q13 option 5 is not checked.",
+   "confirm": "No"
+  },
+  {
+   "variable": "q14_leader_done",
+   "item": "Q14",
+   "issue": "'Sau câu này, xin đến câu 17'.",
+   "decision": "Q15–Q16 hidden for non-leaders (Q12 = 2).",
+   "confirm": "No"
+  },
+  {
+   "variable": "q16_support",
+   "item": "Q16",
+   "issue": "Q16 follows Q15 (leader path) and non-leaders skip from Q14 to Q17.",
+   "decision": "Q16 shown only to group leaders (Q12 = 1).",
+   "confirm": "Yes"
+  },
+  {
+   "variable": "q16_support",
+   "item": "Q16",
+   "issue": "Single or multiple answers not stated.",
+   "decision": "radio (single answer).",
+   "confirm": "Yes"
+  },
+  {
+   "variable": "q17_leave_reason",
+   "item": "Q17",
+   "issue": "'Chỉ trả lời nếu bạn đã rời khỏi USMLE'.",
+   "decision": "Shown only if Q2 = 2 (no longer participating), regardless of the Q8/Q12 path.",
+   "confirm": "Yes"
+  },
+  {
+   "variable": "q13_leader_tasks, q14_leader_done, q15_self_eval",
+   "item": "Q13–Q15",
+   "issue": "Options 'Không cần làm gì cả' / 'Tôi không làm gì cả' / 'Không rõ' contradict other options.",
+   "decision": "@NONEOFTHEABOVE on those codes (Q13: 5, 8; Q14: 8; Q15: 5).",
+   "confirm": "Yes"
+  },
+  {
+   "variable": "(several)",
+   "item": "Q4–Q7, Q9, Q10, Q13–Q17",
+   "issue": "'Khác (ghi rõ)' options.",
+   "decision": "Code 9 kept; '_oth' text field shown when 9 is chosen.",
+   "confirm": "No"
+  },
+  {
+   "variable": "(several)",
+   "item": "Q4–Q17",
+   "issue": "'(câu hỏi nhiều lựa chọn)' in question text.",
+   "decision": "Moved to Field Note ('Nhiều lựa chọn').",
+   "confirm": "No"
+  },
+  {
+   "variable": "q11_sg_suggest, q18_contribute",
+   "item": "Q11, Q18",
+   "issue": "Open-ended questions; typo 'câu hỏi ngỏ'.",
+   "decision": "notes fields; instruction moved to Field Note as 'Câu hỏi mở'.",
+   "confirm": "No"
+  },
+  {
+   "variable": "q11_sg_suggest, q18_contribute",
+   "item": "Q11, Q18",
+   "issue": "Open-ended answers may be left blank by respondents.",
+   "decision": "Required = y per default; clear it if blank answers are acceptable.",
+   "confirm": "Yes"
+  }
+ ]
+}
