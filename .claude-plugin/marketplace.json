@@ -1,18 +1,18 @@
 {
-  "name": "redcap-skills",
+  "name": "redcap-data-dictionary",
   "owner": {
     "name": "gothmania"
   },
   "metadata": {
-    "description": "Claude skills for building REDCap projects",
-    "version": "1.0.0"
+    "description": "Claude skill that converts case report forms into REDCap data dictionaries",
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "redcap-data-dictionary",
       "source": "./",
       "description": "Convert a case report form (Word, English or Vietnamese) into a REDCap data dictionary (.xlsx), validate it, and export CSV for import.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "gothmania"
       },

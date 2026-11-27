@@ -1,8 +1,8 @@
-# REDCap Skills for Claude
+# REDCap Data Dictionary Skill for Claude
 
-Claude skills for building [REDCap](https://projectredcap.org/) projects.
+A Claude skill for building [REDCap](https://projectredcap.org/) projects.
 
-## redcap-data-dictionary
+## What it does
 
 Turns a case report form (CRF), questionnaire, or survey into a REDCap data dictionary.
 
@@ -37,14 +37,14 @@ Claude asks a few structural questions first (label language, choice codes, inst
 ### Claude Code (plugin marketplace)
 
 ```
-/plugin marketplace add gothmania/redcap-skills
-/plugin install redcap-data-dictionary@redcap-skills
+/plugin marketplace add gothmania/redcap-data-dictionary
+/plugin install redcap-data-dictionary@redcap-data-dictionary
 ```
 
 ### Skills CLI
 
 ```
-npx skills add gothmania/redcap-skills
+npx skills add gothmania/redcap-data-dictionary
 ```
 
 ### Claude.ai or Claude Desktop
